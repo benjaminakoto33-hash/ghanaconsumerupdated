@@ -27,24 +27,33 @@ import star1 from '../images/star1.jpeg';
 import dstvImage from '../images/dstvImage.jpeg';
 
 // ============================================
-// KOFI KAPITO MEMORIAL IMAGE URLs (external)
-// Swap these out for hosted images of Kofi Kapito.
-// Using Unsplash placeholders — replace with real URLs.
+// KOFI KAPITO MEMORIAL IMAGE IMPORTS
+// (local images from ../images/)
 // ============================================
+import kofiPortrait from '../images/kofiPortrait.jpg';
+import kofiFamily from '../images/kofiFamily.jpg';
+import kofiLegacy from '../images/kofiLegacy.jpg';
+import kofiTributeBook from '../images/kofiTributeBook.jpg';
+import kofiHandshake from '../images/kofiHandshake.jpg';
+import kofiSpeaking from '../images/kofiSpeaking.jpg';
+import kofiConsumerAdvocacy from '../images/kofiConsumerAdvocacy.jpg';
+import kofiInterview from '../images/kofiInterview.jpg';
+import kofiEvent from '../images/kofiEvent.jpg';
+import kofiColleagues from '../images/kofiColleagues.jpg';
+
+
 const KOFI_IMAGES = {
-  // Main portrait — hero slide 1 & 3
-  portrait:
-    'https://scontent.facc1-1.fna.fbcdn.net/v/t39.30808-6/933052298_1089219637484368_2021038451139008358_n.jpg?stp=dst-jpg_tt6&cstp=mx810x1080&ctp=p526x296&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeFtALRt203RI1gQIPVSsC06Uk5Xn0xw1rFSTlefTHDWsRIH7iWD2qoPPpIO-XsJGek&_nc_ohc=9snAQAjIod0Q7kNvwFWNOPo&_nc_oc=AdrD9FAfFZlhHykAvcbL9CAa6E7lv3SHJNbZOOoZP3sSa31qY6iE57Zs5o0zECa3myA&_nc_zt=23&_nc_ht=scontent.facc1-1.fna&_nc_gid=y6seuRPUtNAG7VukmkxeMQ&_nc_ss=7b3a8&oh=00_AQX48vixZes_VgYMcuWVxSaL17zPHt1TtcMUhwhvNHFlMw&oe=6B138699',
-  // Family / legacy image — hero slide 2 & legacy section
-  family:
-    'https://scontent.facc1-1.fna.fbcdn.net/v/t39.30808-6/916752350_30289381623983318_3587696088371527043_n.jpg?stp=dst-jpg_tt6&cstp=mx928x1152&ctp=s640x640&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeF7ehQiUrQO5Ev_b1-tY4K7Us-bFGZu-gZSz5sUZm76BhBPD6yN_tPM5unop9BmY3s&_nc_ohc=bqGMfMLLb_oQ7kNvwFQywWn&_nc_oc=AdqRYdo7-Thv4ZiNO1SCZ16_u0ieG4yYJAAgPGFbGEUzx_jTgOv2BdhcU4Gs8lNMjhc&_nc_zt=23&_nc_ht=scontent.facc1-1.fna&_nc_gid=y6seuRPUtNAG7VukmkxeMQ&_nc_ss=7b3a8&oh=00_AQXaRah2PK2wTFrA3mLQ5OWpedneYaDgkySSO32ML2PF3Q&oe=6B13AB28',
-  // Optional additional images for the third hero slide / gallery
-  legacyAlt:
-    'https://scontent.facc6-1.fna.fbcdn.net/v/t39.30808-6/649406170_27014398918148288_1312281414241463916_n.jpg?stp=dst-jpg_tt6&cstp=mx638x960&ctp=p526x296&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeHg8ZWKJyhnj7ZttjxpUsgalPzaJsvhvGyU_Nomy-G8bC790HWoClmJM2a8Jzw_oLA&_nc_ohc=2L3nKdAbHbYQ7kNvwHZ-JfW&_nc_oc=AdqAQzG0OomADf--lyGuPwWYn74KRiMarSMPpOky09KGKbT1wbl6WP8kmxrztHdQEmk&_nc_zt=23&_nc_ht=scontent.facc6-1.fna&_nc_gid=NpNPaXZIKvQ4rbtE9GYL1g&_nc_ss=7b3a8&oh=00_AQX388ACLatEBGzm7osYsIf71cWlMFCLRX6_vObsIUFyqw&oe=6B138C54',
-  tributeBook:
-    'https://scontent.facc1-1.fna.fbcdn.net/v/t39.30808-6/648527721_26943524715235709_6439989345203411661_n.jpg?stp=dst-jpg_tt6&cstp=mx1365x2048&ctp=p526x296&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeHAseQ_BpkYtvThCEqQFuHXd6PCR-YPWdJ3o8JH5g9Z0jcIODDpEefrDf0PG5KHiSw&_nc_ohc=rWVW3N85pOgQ7kNvwHB0VEI&_nc_oc=AdpyKLzgmCRw0rmt7DiFidbUCuyBt5Gq5mJQLyF2rpB_jNAB0pExTNiglkcqO_Jqcyk&_nc_zt=23&_nc_ht=scontent.facc1-1.fna&_nc_gid=ZFJ_pOkKIaCP_M1mtLS9Xw&_nc_ss=7b3a8&oh=00_AQWHoQ0KgHITUR4pm6DTmSIab-qUgQwiNOtdp0Q8ed_N7A&oe=6B139472',
-  handshake:
-    'https://scontent.facc6-1.fna.fbcdn.net/v/t39.30808-6/927884073_10238775423016876_7161429525616818247_n.jpg?stp=dst-jpg_tt6&cstp=mx1398x1610&ctp=s590x590&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeGsWnol34_SXMZ6k0kSG14qflqPDnDjHAh-Wo8OcOMcCK_TPZOtwnYK7fp-dta6ngw&_nc_ohc=VIuAvTpDbO8Q7kNvwEfIgP7&_nc_oc=AdoKEXU5pZMdmpvKXKht6k-j9KYu_S2sAmGYv4m3sGw8N_N_XwMZpmDUiAj3CSOBq80&_nc_zt=23&_nc_ht=scontent.facc6-1.fna&_nc_gid=sRqV_WVdmHr1HMIVikl4xQ&_nc_ss=7b3a8&oh=00_AQXwyZ8J1RJzI7XgOwXUY69ZgyPKjfPIqASizkXrpFQTbg&oe=6B13AD2F',
+  portrait: kofiPortrait,
+  family: kofiFamily,
+  legacyAlt: kofiLegacy,
+  tributeBook: kofiTributeBook,
+  handshake: kofiHandshake,
+  speaking: kofiSpeaking,
+  consumerAdvocacy: kofiConsumerAdvocacy,
+  interview: kofiInterview,
+  event: kofiEvent,
+  colleagues: kofiColleagues,
+  
 };
 
 // ============================================
@@ -627,7 +636,7 @@ const Home = () => {
             </div>
           </div>
 
-          {/* NEW: memorial photo strip — 4 additional Kofi Kapito images */}
+          {/* Memorial photo strip */}
           <div className="mt-20">
             <div className="flex items-center gap-4 mb-6">
               <div className="w-10 h-[2px] bg-[#d7b66b]" />
@@ -660,7 +669,6 @@ const Home = () => {
           TRIBUTE CTA BANNER
       ========================================= */}
       <section className="relative overflow-hidden bg-[#211e19] text-white py-16">
-        {/* Soft background image tint */}
         <div
           className="absolute inset-0 opacity-20 bg-cover bg-center"
           style={{ backgroundImage: `url(${KOFI_IMAGES.tributeBook})` }}
