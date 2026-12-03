@@ -32,7 +32,7 @@ import dstvImage from '../images/dstvImage.jpeg';
 // ============================================
 import kofiPortrait from '../images/kofiPortrait.jpg';
 import kofiFamily from '../images/kofiFamily.jpg';
-import kofiLegacy from '../images/kofiLegacy.jpg';
+
 import kofiTributeBook from '../images/kofiTributeBook.jpg';
 import kofiHandshake from '../images/kofiHandshake.jpg';
 import kofiSpeaking from '../images/kofiSpeaking.jpg';
@@ -45,7 +45,7 @@ import kofiColleagues from '../images/kofiColleagues.jpg';
 const KOFI_IMAGES = {
   portrait: kofiPortrait,
   family: kofiFamily,
-  legacyAlt: kofiLegacy,
+  legacyAlt: strengthImage3 ,
   tributeBook: kofiTributeBook,
   handshake: kofiHandshake,
   speaking: kofiSpeaking,
